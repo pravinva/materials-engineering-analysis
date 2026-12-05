@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global materials hubs · Materials Engineering Analysis</title>
+  <meta name="description" content="World map of materials hubs for semiconductors, aerospace, automotive and chemicals, with schematic material flows from Australia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <div class="page-head">
+      <div class="eyebrow">Global presence</div>
+      <h1>Where the materials industries cluster</h1>
+      <p>Semiconductor fabs, aerospace composites, automotive R&amp;D and chemical sites sit in a few clusters around the world. Australia sends raw and refined materials into several of them. The dashed lines are schematic flows, not shipping routes.</p>
+    </div>
+
+    <div class="section">
+      <div class="map-box tall" id="worldMap"></div>
+      <div class="pill-row" id="worldLegend" style="margin-top:10px"></div>
+    </div>
+
+    <div class="section">
+      <h2>Hub directory</h2>
+      <div class="tbl-wrap"><table class="tbl" id="hubTable"></table></div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

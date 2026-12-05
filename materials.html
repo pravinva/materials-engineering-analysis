@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Material families · Materials Engineering Analysis</title>
+  <meta name="description" content="Metals, composites, ceramics, polymers and semiconductors compared on density, strength, heat resistance, corrosion and cost, with failure modes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <div class="page-head">
+      <div class="eyebrow">Material families</div>
+      <h1>Which material for which job</h1>
+      <p>Every material trades strength, weight, heat resistance, corrosion, electrical behaviour and cost. Filter the table by family, compare up to four materials on the radar, and see which materials each application relies on.</p>
+    </div>
+
+    <div class="section">
+      <div class="chips" id="famChips"></div>
+      <div class="tbl-wrap" style="margin-top:12px"><table class="tbl" id="matTable"></table></div>
+    </div>
+
+    <div class="section grid g2">
+      <div class="card"><h3>Density, lightest to heaviest</h3><div class="chart-box lg"><canvas id="cDensity"></canvas></div></div>
+      <div class="card"><h3>Property profile</h3>
+        <p class="muted" style="font-size:.84rem;margin:0 0 8px">Pick up to four materials. Scores run 0 to 10 and are qualitative comparisons, not test data.</p>
+        <div class="chips" id="radarPick" style="margin-bottom:10px"></div>
+        <div class="chart-box lg"><canvas id="cRadar"></canvas></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Materials against applications</h2>
+      <p class="lead">A dot means the application relies on that material family. Use it to see where a material skill transfers.</p>
+      <div class="tbl-wrap"><table class="tbl" id="matrix"></table></div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

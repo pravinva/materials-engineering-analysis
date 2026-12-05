@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Application sectors · Materials Engineering Analysis</title>
+  <meta name="description" content="Materials engineering applications: semiconductors, space, automotive, high-tech, chemical and heavy engineering, in Australia and worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <div class="page-head">
+      <div class="eyebrow">Application sectors</div>
+      <h1>What the materials go into</h1>
+      <p>Six sectors, from chips to ships. Each one turns a short list of materials into products that must survive a demanding environment. Pick a sector to see the materials, properties and failure modes, an exploded product stack, and where Australia and the world fit.</p>
+    </div>
+
+    <div class="section">
+      <div class="grid g3" id="appGrid"></div>
+    </div>
+
+    <div class="section">
+      <h2>Deep dive</h2>
+      <div class="card" id="appDetail"></div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

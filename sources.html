@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sources and method · Materials Engineering Analysis</title>
+  <meta name="description" content="Sources and method for the materials engineering analysis, and how to verify figures before quoting them." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <div class="page-head">
+      <div class="eyebrow">Sources &amp; method</div>
+      <h1>Where the data came from</h1>
+      <p>This app is an orientation tool. It draws on public reports, company disclosures and open databases, and it uses clearly labelled analyst judgement where no published figure exists.</p>
+    </div>
+
+    <div class="section">
+      <div class="grid g3" id="sourceGrid"></div>
+    </div>
+
+    <div class="section">
+      <h2>Method notes</h2>
+      <div class="grid g2">
+        <div class="card"><h3>Scores and demand</h3><p class="muted">Property scores (0 to 10) and demand ratings (1 to 5) are qualitative comparisons made for teaching and orientation. They are not test data or published statistics.</p></div>
+        <div class="card"><h3>Sites and owners</h3><p class="muted">Site locations are approximate. Ownership, status and timing (especially for projects under construction) change often. Verify with ASX announcements or the owner's latest report.</p></div>
+        <div class="card"><h3>Materials data</h3><p class="muted">Densities are typical handbook values. Real alloys and composites vary by composition, processing and orientation, so use the datasheet for design work.</p></div>
+        <div class="card"><h3>Careers</h3><p class="muted">Roles, skills and projects are a guide. Confirm unit content, licences and entry requirements with the university and current job ads.</p></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

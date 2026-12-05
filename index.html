@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Australian materials map · Materials Engineering Analysis</title>
+  <meta name="description" content="Interactive map of materials sites in Australia: steelworks, alumina and aluminium, lithium and rare earths, research labs, space and heavy engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <div class="page-head">
+      <div class="eyebrow">Materials Engineering · Australia</div>
+      <h1>Where Australia's materials are made, processed and researched</h1>
+      <p>From steelworks and alumina refineries to rare earths, lithium chemicals, space launch and the labs that test new alloys. Filter by sector or state, then click a site to see its owner and what it does.</p>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="section">
+      <div class="explorer">
+        <aside class="side">
+          <input type="search" id="q" placeholder="Search site, owner, process…" />
+          <label class="field">Sector</label>
+          <div class="chips" id="sectorChips"></div>
+          <div class="pill-row" style="margin-top:6px">
+            <button class="btn" id="allOn">All</button><button class="btn" id="allOff">None</button>
+          </div>
+          <label class="field">State / Territory</label>
+          <select id="state"></select>
+          <label class="field"><span id="count"></span></label>
+          <div class="mine-list" id="list"></div>
+        </aside>
+        <div class="map" id="map"></div>
+        <aside class="detail" id="detail">
+          <div class="eyebrow">Selected site</div>
+          <p class="muted">Click a site on the map or in the list to see its owner and what it does, and how it links to materials supply chains.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="section grid g2">
+      <div class="card"><h3>Sites by sector</h3><div class="chart-box"><canvas id="cSector"></canvas></div></div>
+      <div class="card"><h3>Sites by state</h3><div class="chart-box"><canvas id="cState"></canvas></div></div>
+    </div>
+
+    <div class="section">
+      <h2>Go deeper</h2>
+      <div class="grid g3 cta-cards">
+        <a class="card" href="applications.html"><div class="ic">🧩</div><h3>Application sectors</h3><p class="muted">Semiconductors, space, automotive, high-tech, chemical and heavy engineering: the materials that matter and the failure modes to manage, with exploded layer diagrams.</p></a>
+        <a class="card" href="materials.html"><div class="ic">🧱</div><h3>Material families</h3><p class="muted">Metals, composites, ceramics, polymers and semiconductors compared on density, strength, heat resistance and cost, with failure modes.</p></a>
+        <a class="card" href="companies.html"><div class="ic">🏭</div><h3>Company deep dives</h3><p class="muted">BlueScope, Alcoa, Lynas, Orica, Intel, TSMC, Toyota, Hexcel and more: materials, technology, Australian footprint and supply chain.</p></a>
+        <a class="card" href="world.html"><div class="ic">🌏</div><h3>Global hubs</h3><p class="muted">Where the semiconductor, aerospace, automotive and chemical clusters are, and how Australian materials flow into them.</p></a>
+        <a class="card" href="careers.html"><div class="ic">🎓</div><h3>Careers, projects & platforms</h3><p class="muted">Materials engineering roles, a UOW pathway, projects to build from home and the free and student tools used in industry.</p></a>
+        <a class="card" href="sources.html"><div class="ic">📚</div><h3>Sources & method</h3><p class="muted">Where the data came from and how to verify it before quoting.</p></a>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

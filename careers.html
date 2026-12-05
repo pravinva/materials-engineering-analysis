@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Careers, projects and platforms · Materials Engineering Analysis</title>
+  <meta name="description" content="Materials engineering careers in Australia, a UOW pathway, projects to build from home, and free and student platforms used in industry." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <main>
+
+    <section class="hero">
+      <div class="eyebrow">Careers · Projects · Platforms</div>
+      <h1>Become a materials engineer who can work with data</h1>
+      <p>Materials engineering is still the foundation of heavy industry, defence, space and semiconductors. Graduates who pair materials science with data, simulation and a clear failure-analysis story stand out. Here is where the roles are, how to build a portfolio from home, and which free tools industry actually uses.</p>
+    </section>
+
+    <div class="section">
+      <h2>1 · Roles and demand</h2>
+      <p class="lead">Demand is an analyst view on a 1–5 scale, not a published statistic. Check Jobs and Skills Australia and live job ads for the latest picture.</p>
+      <div class="grid g3" id="roleGrid"></div>
+    </div>
+
+    <div class="section">
+      <h2>2 · Where the demand comes from</h2>
+      <div class="card"><div class="chart-box lg"><canvas id="cDrivers"></canvas></div></div>
+    </div>
+
+    <div class="section">
+      <h2>3 · Stand out at UOW</h2>
+      <div class="grid g4">
+        <div class="card pop"><div class="ic">🔬</div><h3>Get into a lab</h3><p class="muted">Join materials research at the UOW Australian Institute for Innovative Materials, and ask for a summer project on characterisation or alloy testing.</p></div>
+        <div class="card pop"><div class="ic">📐</div><h3>Choose the electives</h3><p class="muted">Corrosion, welding metallurgy, failure analysis, polymers and composites, and any data or simulation units. Check the current handbook.</p></div>
+        <div class="card pop"><div class="ic">🧪</div><h3>Earn a credential</h3><p class="muted">Non-destructive testing (NDT) certification, welding inspection and a Python or SQL data course are cheap, recognised signals.</p></div>
+        <div class="card pop"><div class="ic">🤝</div><h3>Join the society</h3><p class="muted">Materials Australia and student chapters open doors to mentors, site visits and internships. Attend one event a term.</p></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>4 · Free and student platforms</h2>
+      <p class="lead">Free tools, student offers and university licences. Industry uses a mix of open-source simulation and commercial software, so learn both.</p>
+      <div class="grid g4" id="platformGrid"></div>
+    </div>
+
+    <div class="section">
+      <h2>5 · Projects to build from home</h2>
+      <p class="lead">Each project runs on a free tier. Publish one short write-up per project on GitHub.</p>
+      <div class="grid g2" id="projectGrid"></div>
+    </div>
+
+    <div class="section">
+      <h2>6 · Where to apply</h2>
+      <div class="grid g3">
+        <div class="card"><div class="meter-label">Heavy industry</div><p style="margin:6px 0 0">BlueScope, Alcoa, Orica, Bradken, Austal and mining services in WA and QLD.</p></div>
+        <div class="card"><div class="meter-label">Critical minerals</div><p style="margin:6px 0 0">Lynas, Iluka, IGO and battery-chemistry refineries in WA.</p></div>
+        <div class="card"><div class="meter-label">Research and space</div><p style="margin:6px 0 0">CSIRO, ANSTO, universities and launch companies such as Gilmour Space.</p></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/data-materials.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
